@@ -49,7 +49,10 @@
   nav{position:fixed;top:0;left:0;right:0;z-index:100;backdrop-filter:blur(14px);
       background:rgba(123,34,24,.78);border-bottom:1px solid rgba(212,175,55,.25);transition:.3s}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-  .logo{font-family:var(--font-display);font-weight:800;font-size:1.4rem;letter-spacing:.04em;color:var(--gold)}
+  .logo{font-family:var(--font-display);font-weight:800;font-size:1.4rem;letter-spacing:.04em;color:var(--gold);display:flex;align-items:center;gap:10px}
+  .logo img{height:40px;width:auto;display:block}
+  .hero-logo{width:min(280px,70%);height:auto;margin-bottom:8px;filter:drop-shadow(0 8px 26px rgba(0,0,0,.45))}
+  @media(max-width:880px){.hero-logo{margin:0 auto 8px;display:block}}
   .nav-links{display:flex;gap:30px;align-items:center}
   .nav-links a{color:var(--muted);font-size:.94rem;font-weight:500;transition:.2s}
   .nav-links a:hover{color:var(--gold)}
@@ -200,7 +203,7 @@
 
 <nav>
   <div class="wrap">
-    <div class="logo">HISTORIAI</div>
+    <div class="logo"><img src="logo.png" alt="HistoriAI" /></div>
     <div class="nav-links">
       <a href="#features">Tính năng</a>
       <a href="#how">Cách hoạt động</a>
@@ -215,6 +218,7 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="reveal in">
+      <img src="logo.png" alt="HistoriAI" class="hero-logo" />
       <div class="badge"><i></i> EdTech · AI · 3D · AR · Gamification</div>
       <h1>Chạm vào <span class="grad">lịch sử Việt Nam</span></h1>
       <p class="lead">HistoriAI biến môn Sử từ "học thuộc khô khan" thành hành trình nhập vai: xem trận đánh 3D, trò chuyện cùng vĩ nhân bằng AI, và chinh phục Đấu Trường Sử Việt.</p>
@@ -396,7 +400,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="logo serif">HISTORIAI</div>
+    <img src="logo.png" alt="HistoriAI" style="height:64px;margin-bottom:10px" />
     <p>“Chạm vào lịch sử Việt Nam.” · Đội HistoJourney · EXE101_02 · FPT University Đà Nẵng · 2026</p>
   </div>
 </footer>
